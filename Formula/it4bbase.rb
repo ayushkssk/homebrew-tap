@@ -1,8 +1,8 @@
 class It4bbase < Formula
   desc "Standalone CLI for IT4BBase (Self-hosted BaaS & Sites)"
   homepage "https://base.it4b.in"
-  url "https://github.com/ayushkssk/it4bbase-cli/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "cbc09407bb17227e71d68332e37d9ba078804950a5851a6bbb049e60649c112c"
+  url "https://github.com/ayushkssk/it4bbase-cli/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "cdfcb80eee9cc61b0846a6926b14bafb736b0ff37afaa408efebb41600902a5a"
   license "MIT"
 
   depends_on "node"
